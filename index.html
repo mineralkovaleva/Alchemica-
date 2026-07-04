@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Kovalev Mineral | Sovereign Matrix</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,500;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+        /* Базовые luxury-настройки стиля */
+        body {
+            background-color: #080808;
+            color: #e5e5e5;
+            font-family: 'Cormorant Garamond', serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, .btn-luxury {
+            font-family: 'Cinzel', serif;
+            letter-spacing: 3px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* 1. ОБНОВЛЕННАЯ HERO-СЕКЦИЯ (Много воздуха, без перегруза) */
+        .hero-section {
+            height: 100vh;
+            display: flex;
+            align-content: center;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: radial-gradient(circle, rgba(20,20,20,1) 0%, rgba(8,8,8,1) 100%);
+            border-bottom: 1px solid rgba(197, 160, 89, 0.1);
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero-section h1 {
+            font-size: 3rem;
+            color: #ffffff;
+            margin-bottom: 20px;
+            font-weight: 400;
+            text-shadow: 0 0 20px rgba(255,255,255,0.1);
+        }
+
+        .hero-subtitle {
+            font-size: 1.35rem;
+            color: #c5a059; /* Благородное золото */
+            font-style: italic;
+            margin-bottom: 40px;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        /* Премиальная кнопка */
+        .btn-luxury {
+            display: inline-block;
+            background: transparent;
+            color: #ffffff;
+            border: 1px solid #c5a059;
+            padding: 15px 40px;
+            font-size: 0.85rem;
+            text-decoration: none;
+            transition: all 0.5s ease;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .btn-luxury:hover {
+            background: #c5a059;
+            color: #080808;
+            box-shadow: 0 0 15px rgba(197, 160, 89, 0.4);
+        }
+
+        /* 2. СЕКЦИЯ ФИЛОСОФИИ (Сюда мы перенесли цитату ниже) */
+        .philosophy-section {
+            padding: 140px 0;
+            text-align: center;
+            background-color: #0a0a0a;
+            position: relative;
+        }
+
+        .quote-container {
+            max-width: 850px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .quote-text {
+            font-size: 2rem;
+            line-height: 1.7;
+            color: #e5e5e5;
+            font-style: italic;
+            font-weight: 300;
+        }
+
+        .quote-author {
+            margin-top: 30px;
+            font-family: 'Cinzel', serif;
+            font-size: 0.8rem;
+            color: #c5a059;
+            letter-spacing: 4px;
+        }
+
+        /* 3. СЕКЦИЯ ТАКТИЛЬНОСТИ / РИТУАЛА */
+        .ritual-section {
+            padding: 100px 0;
+            background-color: #080808;
+            border-top: 1px solid rgba(197, 160, 89, 0.05);
+        }
+
+        .ritual-grid {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .ritual-image {
+            flex: 1;
+            height: 450px;
+            background: linear-gradient(45deg, #111, #1a1a1a); /* Заглушка под красивое фото */
+            border: 1px solid rgba(197, 160, 89, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #444;
+            letter-spacing: 2px;
+        }
+
+        .ritual-info {
+            flex: 1;
+        }
+
+        .ritual-info h2 {
+            color: #ffffff;
+            font-size: 2rem;
+            margin-bottom: 25px;
+            font-weight: 400;
+        }
+
+        .ritual-info p {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: #a5a5a5;
+            margin-bottom: 20px;
+        }
+
+        .ritual-highlight {
+            color: #c5a059;
+            font-weight: 500;
+        }
+
+        /* 4. ЭЛЕГАНТНЫЙ CHECKOUT (Закрытый консьерж-сервис вместо кошелька) */
+        .checkout-section {
+            padding: 120px 0;
+            background: linear-gradient(to bottom, #080808, #0f0f0f);
+            text-align: center;
+        }
+
+        .checkout-card {
+            max-width: 650px;
+            margin: 0 auto;
+            border: 1px solid rgba(197, 160, 89, 0.2);
+            padding: 60px 40px;
+            background: rgba(15, 15, 15, 0.8);
+            backdrop-filter: blur(10px);
+        }
+
+        .checkout-card h3 {
+            color: #ffffff;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .checkout-subtitle {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            color: #c5a059;
+            letter-spacing: 3px;
+            margin-bottom: 35px;
+        }
+
+        .steps-container {
+            text-align: left;
+            margin-bottom: 40px;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .step-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+
+        .step-number {
+            color: #c5a059;
+            font-weight: bold;
+            margin-right: 15px;
+            font-size: 0.9rem;
+            border: 1px solid rgba(197, 160, 89, 0.3);
+            padding: 2px 8px;
+            border-radius: 50%;
+        }
+
+        .step-text {
+            font-size: 0.85rem;
+            color: #b5b5b5;
+            line-height: 1.5;
+            font-weight: 300;
+        }
+
+        /* Адаптивность для мобильных */
+        @media (max-width: 768px) {
+            .hero-section h1 { font-size: 2.2rem; }
+            .quote-text { font-size: 1.5rem; }
+            .ritual-grid { flex-direction: column; gap: 30px; }
+            .checkout-card { padding: 40px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero-section">
+        <div class="container hero-content">
+            <h1>THE EVOLUTION OF BIOFIELD</h1>
+            <p class="hero-subtitle">A sovereign matrix of cellular longevity and quantum alignment.<br>Designed exclusively for the elite.</p>
+            <a href="#diagnose" class="btn-luxury">BEGIN DIAGNOSTICS</a>
+        </div>
+    </section>
+
+    <section class="philosophy-section">
+        <div class="container quote-container">
+            <p class="quote-text">
+                "Each interaction with the Crystal activates a profound cellular awakening, 
+                accelerating the manifestation of your sovereign blueprint."
+            </p>
+            <div class="quote-author">— THE ALCHEMICAL COUNCIL</div>
+        </div>
+    </section>
+
+    <section class="ritual-section">
+        <div class="container ritual-grid">
+            <div class="ritual-image">
+                [ VISUAL MASTERPIECE PLACEHOLDER ]
+            </div>
+            <div class="ritual-info">
+                <h2>THE FORM & RITUAL</h2>
+                <p>The Kovalev Mineral is presented as a <span class="ritual-highlight">rare, water-soluble crystalline matrix</span>. It is not merely a product, but a sacred daily activation.</p>
+                <p>Every morning, dissolved into structured water, it recalibrates your physical vehicle and refines your energetic field to its highest frequency.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="checkout-section">
+        <div class="container">
+            <div class="checkout-card">
+                <h3>SECURE ALLOCATION & DISCRETION</h3>
+                <div class="checkout-subtitle">Private Concierge Service</div>
+                
+                <div class="steps-container">
+                    <div class="step-item">
+                        <span class="step-number">1</span>
+                        <span class="step-text">Click the secure button below to initiate contact with your personal Web3 Concierge via Telegram.</span>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">2</span>
+                        <span class="step-text">Upon verification, you will receive a unique, single-use secure deposit address (supporting USDT or private Bank Wire).</span>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-number">3</span>
+                        <span class="step-text">Your allocation will be instantly secured, customized, and prepared for discreet global dispatch.</span>
+                    </div>
+                </div>
+
+                <a href="https://t.me/YOUR_BOT_USERNAME" class="btn-luxury" target="_blank">CONNECT WITH CONCIERGE</a>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
